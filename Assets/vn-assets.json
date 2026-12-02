@@ -1,0 +1,398 @@
+{
+  "pathRoot": "Assets",
+  "sprites": {
+    "choi-minseok": {
+      "label": "최민석",
+      "default": "default",
+      "states": [
+        {
+          "key": "default",
+          "label": "기본",
+          "path": "sprites/choi-minseok/default.webp"
+        },
+        {
+          "key": "irritated",
+          "label": "짜증",
+          "path": "sprites/choi-minseok/irritated.webp"
+        },
+        {
+          "key": "evasive",
+          "label": "회피",
+          "path": "sprites/choi-minseok/evasive.webp"
+        },
+        {
+          "key": "shaken",
+          "label": "무너짐",
+          "path": "sprites/choi-minseok/shaken.webp"
+        }
+      ]
+    },
+    "han-seoyun": {
+      "label": "한서윤",
+      "default": "smiling",
+      "states": [
+        {
+          "key": "smiling",
+          "label": "생전의 미소",
+          "path": "sprites/han-seoyun/smiling.webp"
+        },
+        {
+          "key": "tired",
+          "label": "지친 얼굴",
+          "path": "sprites/han-seoyun/tired.webp"
+        }
+      ]
+    },
+    "jang-hyeonu": {
+      "label": "장현우",
+      "default": "default",
+      "states": [
+        {
+          "key": "default",
+          "label": "기본",
+          "path": "sprites/jang-hyeonu/default.webp"
+        },
+        {
+          "key": "serious",
+          "label": "심각",
+          "path": "sprites/jang-hyeonu/serious.webp"
+        },
+        {
+          "key": "silent",
+          "label": "말없음",
+          "path": "sprites/jang-hyeonu/silent.webp"
+        }
+      ]
+    },
+    "jeong-yujin": {
+      "label": "정유진",
+      "default": "default",
+      "states": [
+        {
+          "key": "default",
+          "label": "기본",
+          "path": "sprites/jeong-yujin/default.webp"
+        },
+        {
+          "key": "tense",
+          "label": "굳음",
+          "path": "sprites/jeong-yujin/tense.webp"
+        },
+        {
+          "key": "wavering",
+          "label": "흔들림",
+          "path": "sprites/jeong-yujin/wavering.webp"
+        },
+        {
+          "key": "confession",
+          "label": "고백",
+          "path": "sprites/jeong-yujin/confession.webp"
+        }
+      ]
+    },
+    "kang-taesik": {
+      "label": "강태식",
+      "default": "warm",
+      "states": [
+        {
+          "key": "warm",
+          "label": "기본(온화)",
+          "path": "sprites/kang-taesik/warm.webp"
+        },
+        {
+          "key": "cold",
+          "label": "차가움",
+          "path": "sprites/kang-taesik/cold.webp"
+        },
+        {
+          "key": "displeased",
+          "label": "불쾌",
+          "path": "sprites/kang-taesik/displeased.webp"
+        }
+      ]
+    },
+    "kim-nayeon": {
+      "label": "김나연",
+      "default": "default",
+      "states": [
+        {
+          "key": "default",
+          "label": "기본",
+          "path": "sprites/kim-nayeon/default.webp"
+        },
+        {
+          "key": "anxious",
+          "label": "불안",
+          "path": "sprites/kim-nayeon/anxious.webp"
+        },
+        {
+          "key": "tearful",
+          "label": "울먹임",
+          "path": "sprites/kim-nayeon/tearful.webp"
+        },
+        {
+          "key": "guilty",
+          "label": "죄책감",
+          "path": "sprites/kim-nayeon/guilty.webp"
+        }
+      ]
+    },
+    "lee-dohyeon": {
+      "label": "이도현",
+      "default": "relaxed",
+      "states": [
+        {
+          "key": "relaxed",
+          "label": "기본(여유)",
+          "path": "sprites/lee-dohyeon/relaxed.webp"
+        },
+        {
+          "key": "tense",
+          "label": "굳음",
+          "path": "sprites/lee-dohyeon/tense.webp"
+        },
+        {
+          "key": "defensive",
+          "label": "방어",
+          "path": "sprites/lee-dohyeon/defensive.webp"
+        },
+        {
+          "key": "blank",
+          "label": "무표정",
+          "path": "sprites/lee-dohyeon/blank.webp"
+        }
+      ]
+    },
+    "park-jeongho": {
+      "label": "박정호",
+      "default": "default",
+      "states": [
+        {
+          "key": "default",
+          "label": "기본",
+          "path": "sprites/park-jeongho/default.webp"
+        },
+        {
+          "key": "uneasy",
+          "label": "난처",
+          "path": "sprites/park-jeongho/uneasy.webp"
+        },
+        {
+          "key": "evasive",
+          "label": "회피",
+          "path": "sprites/park-jeongho/evasive.webp"
+        },
+        {
+          "key": "silent",
+          "label": "침묵",
+          "path": "sprites/park-jeongho/silent.webp"
+        }
+      ]
+    },
+    "seo-jihye": {
+      "label": "서지혜",
+      "default": "default",
+      "states": [
+        {
+          "key": "default",
+          "label": "기본",
+          "path": "sprites/seo-jihye/default.webp"
+        },
+        {
+          "key": "composed",
+          "label": "담담",
+          "path": "sprites/seo-jihye/composed.webp"
+        },
+        {
+          "key": "restrained-anger",
+          "label": "분노를 누름",
+          "path": "sprites/seo-jihye/restrained-anger.webp"
+        }
+      ]
+    },
+    "yoon-jaehyeok": {
+      "label": "윤재혁",
+      "default": "default",
+      "states": [
+        {
+          "key": "default",
+          "label": "기본",
+          "path": "sprites/yoon-jaehyeok/default.webp"
+        },
+        {
+          "key": "hesitant",
+          "label": "머뭇거림",
+          "path": "sprites/yoon-jaehyeok/hesitant.webp"
+        },
+        {
+          "key": "afraid",
+          "label": "두려움",
+          "path": "sprites/yoon-jaehyeok/afraid.webp"
+        },
+        {
+          "key": "resolved",
+          "label": "결심",
+          "path": "sprites/yoon-jaehyeok/resolved.webp"
+        }
+      ]
+    }
+  },
+  "scenes": {
+    "cafe": {
+      "label": "회사 앞 카페",
+      "path": "scenes/cafe.webp"
+    },
+    "counseling-reception": {
+      "label": "외부 상담기관 접수 공간",
+      "path": "scenes/counseling-reception.webp"
+    },
+    "detective-desk": {
+      "label": "의뢰 메일을 여는 탐정의 책상",
+      "path": "scenes/detective-desk.webp"
+    },
+    "eighth-floor-night": {
+      "label": "밤의 8층",
+      "path": "scenes/eighth-floor-night.webp"
+    },
+    "elevator-lobby": {
+      "label": "로비·엘리베이터",
+      "path": "scenes/elevator-lobby.webp"
+    },
+    "executive-corridor": {
+      "label": "12층 대표이사실 앞 복도",
+      "path": "scenes/executive-corridor.webp"
+    },
+    "meeting-room-b": {
+      "label": "면담용 회의실 B",
+      "path": "scenes/meeting-room-b.webp"
+    },
+    "planning-office": {
+      "label": "서비스기획팀 사무실 전경",
+      "path": "scenes/planning-office.webp"
+    },
+    "police-interview": {
+      "label": "형사와 마주 앉는 자리",
+      "path": "scenes/police-interview.webp"
+    },
+    "restricted-restroom-corridor": {
+      "label": "통제선이 쳐진 8층 복도",
+      "path": "scenes/restricted-restroom-corridor.webp"
+    },
+    "seoyun-desk-night": {
+      "label": "밤의 서윤 자리",
+      "path": "scenes/seoyun-desk-night.webp"
+    },
+    "work-system": {
+      "label": "업무 시스템 모니터",
+      "path": "scenes/work-system.webp"
+    }
+  },
+  "events": {
+    "behind-counsel": {
+      "label": "변호사 뒤의 이도현",
+      "path": "events/behind-counsel.webp"
+    },
+    "cafe-testimony": {
+      "label": "카페에서 입을 여는 서지혜",
+      "path": "events/cafe-testimony.webp"
+    },
+    "ceo-envelope": {
+      "label": "대표가 내려놓은 봉투",
+      "path": "events/ceo-envelope.webp"
+    },
+    "ending-incomplete": {
+      "label": "불완전한 정의",
+      "path": "events/ending-incomplete.webp"
+    },
+    "ending-one-person": {
+      "label": "한 사람의 범죄",
+      "path": "events/ending-one-person.webp"
+    },
+    "ending-silence": {
+      "label": "침묵의 대가",
+      "path": "events/ending-silence.webp"
+    },
+    "ending-tragedy": {
+      "label": "개인의 비극",
+      "path": "events/ending-tragedy.webp"
+    },
+    "ending-truth": {
+      "label": "진실의 기록",
+      "path": "events/ending-truth.webp"
+    },
+    "ending-wrong": {
+      "label": "잘못된 범인",
+      "path": "events/ending-wrong.webp"
+    },
+    "external-expert-folder": {
+      "label": "서윤의 PC에 열린 폴더",
+      "path": "events/external-expert-folder.webp"
+    },
+    "hr-handover": {
+      "label": "말없이 건네는 한 장",
+      "path": "events/hr-handover.webp"
+    },
+    "messages-restored": {
+      "label": "부분 캡처와 복원본",
+      "path": "events/messages-restored.webp"
+    },
+    "october-documents": {
+      "label": "10월 6일과 7일의 두 문서",
+      "path": "events/october-documents.webp"
+    },
+    "opening-1417": {
+      "label": "14시 17분, 복도의 소란",
+      "path": "events/opening-1417.webp"
+    },
+    "seoyun-memory": {
+      "label": "서윤의 생전 모습",
+      "path": "events/seoyun-memory.webp"
+    },
+    "visitor-applicant": {
+      "label": "방문 등록 기록의 신청자",
+      "path": "events/visitor-applicant.webp"
+    }
+  },
+  "interface": {
+    "chapter-01": {
+      "label": "1장 제목 카드",
+      "path": "interface/chapter-01.webp"
+    },
+    "chapter-02": {
+      "label": "2장 제목 카드",
+      "path": "interface/chapter-02.webp"
+    },
+    "chapter-03": {
+      "label": "3장 제목 카드",
+      "path": "interface/chapter-03.webp"
+    },
+    "chapter-04": {
+      "label": "4장 제목 카드",
+      "path": "interface/chapter-04.webp"
+    },
+    "chapter-05": {
+      "label": "5장 제목 카드",
+      "path": "interface/chapter-05.webp"
+    },
+    "chapter-06": {
+      "label": "6장 제목 카드",
+      "path": "interface/chapter-06.webp"
+    },
+    "chapter-07": {
+      "label": "7장 제목 카드",
+      "path": "interface/chapter-07.webp"
+    },
+    "notebook-cover": {
+      "label": "탐정 수첩 표지",
+      "path": "interface/notebook-cover.webp"
+    },
+    "notebook-paper": {
+      "label": "탐정 수첩 속지",
+      "path": "interface/notebook-paper.webp"
+    },
+    "title-key-visual": {
+      "label": "타이틀 키비주얼",
+      "path": "interface/title-key-visual.webp"
+    }
+  }
+}
